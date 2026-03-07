@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/TejeendraArragudla">
-    <img src="https://capturly.com/blog/wp-content/uploads/2018/02/Data-Website-Analytics.gif" width="800" alt="MasterHead">
+    <img src="https://capturly.com/blog/wp-content/uploads/2018/02/Data-Website-Analytics.gif" width="500" alt="MasterHead">
   </a>
 </p>
 
@@ -21,13 +21,47 @@
 
 <br>
 
-- 🔭 I’m currently working on **Customer Behaviour Analysis Project Using Python, SQL & Data Visualization.**
-- 🌱 I’m currently learning **Data Analytics, Machine Learning, and Building Projects with Python and SQL.**
-- 👯 I’m looking to collaborate on **AI / Data Science Projects involving Python, SQL, or Data Visualization.**
-- 🤝 I’m looking for help with **Improving ML Projects and Data Storytelling.**
-- 💬 Ask me about **Python for Data Analysis, SQL Queries, Data Visualization, and Power BI.**
-- 📫 How to reach me **tejeendra.arragudla8@gmail.com**
-- ⚡ Fun fact **I started with Python for data...now Python and I are in a Long-term relationship.**
+🎓 BTech graduate specializing in **Artificial Intelligence & Machine Learning**.
+
+📊 Passionate about **Data**, **AI**, and building intelligent systems that solve real-world problems.
+
+I enjoy exploring how data transforms into insights and decisions. Currently I am focused on strengthening my foundations in **Data Analysis, Machine Learning, and AI-powered applications**.
+
+I believe in learning by building, experimenting with projects in Python, SQL, and Data Visualization to understand how technology works in real-world scenarios.
+
+🚀 My **long-term goal** is to become a **Machine Learning Engineer** and build impactful AI products.
+
+🚀 **Current Focus**
+
+🔹 Strengthening Data Analysis skills
+🔹 Building projects using Python + SQL + Power BI
+🔹 Learning Machine Learning concepts and algorithms
+🔹 Exploring AI-powered applications and tools
+
+🧠 **Interests**
+
+💡 Artificial Intelligence
+📊 Data Analysis & Data Visualization
+🤖 Machine Learning
+📈 Data-driven decision making
+🚀 Tech startups and innovative AI products
+🧩 Solving logical and analytical problems
+
+🛠 **Skills**
+**Programming**
+
+Python 🔹 SQL
+
+Basic Data Structures & Algorithms
+
+**Data Analysis**
+
+Data Cleaning 🔹 Data Transformation 🔹 Exploratory Data Analysis (EDA) 🔹 Data Visualization
+
+**Tools & Technologies**
+
+MySQL 🔹 Jupyter Notebook 🔹 Power BI 🔹 Git & GitHub 🔹 Pandas 🔹 NumPy 🔹 Matplotlib / Seaborn
+
 
 <br clear="right"> 
 
